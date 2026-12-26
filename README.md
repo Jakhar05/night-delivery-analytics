@@ -179,7 +179,7 @@ night-delivery-analytics/
 │   ├── dashboard_fixed_cost.csv
 │   └── dashboard_experiment.csv.gz
 │
-├── assignment/
+├── assignments/
 │   ├── questions.md
 │   └── readme.md
 │
@@ -195,7 +195,7 @@ night-delivery-analytics/
 |---|---|
 | `raw_data/` | Original datasets provided for the assignment |
 | `data/` | Processed datasets used by the Streamlit dashboard |
-| `assignment/` | Original assignment documentation and questions |
+| `assignments/` | Original assignment documentation and questions |
 | `Zippto_Night_Owl_Analysis.ipynb` | Complete analytical solution |
 | `app.py` | Streamlit dashboard source code |
 | `requirements.txt` | Dashboard dependencies |
