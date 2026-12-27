@@ -166,7 +166,7 @@ The dashboard consists of four analytical sections:
 night-delivery-analytics/
 │
 ├── raw_data/
-│   ├── orders.csv
+│   ├── orders.csv.gz
 │   ├── customers.csv
 │   ├── stores.csv
 │   ├── riders.csv
@@ -284,6 +284,8 @@ The dashboard uses the processed datasets available in the `data/` directory and
 ## Data Handling
 
 The original assignment datasets are separated from the processed dashboard datasets to preserve data integrity and analytical reproducibility.
+
+The raw orders dataset is stored in lossless gzip format (orders.csv.gz) to accommodate GitHub's browser upload limit. Data integrity was verified against the original CSV, preserving all 340,249 rows and 15 columns.
 
 Original datasets and assignment documentation should only be publicly distributed when authorized by the assignment organizers. Otherwise, they should be retained locally using the specified folder structure.
 
